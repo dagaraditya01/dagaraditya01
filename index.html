@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071525">
+<title>Aditya Dagar | Aviation Career Portfolio</title>
+<style>
+:root{--bg:#071525;--panel:#10243a;--panel2:#142d46;--gold:#e8b95b;--cyan:#73d6e5;--white:#f4f7fb;--muted:#b7c5d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#9ec4dc 1px,transparent 1px);background-size:38px 38px;z-index:-1}
+a{color:var(--cyan)}.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:20px}.brand{font-weight:800;letter-spacing:.12em;color:var(--gold)}.nav a{text-decoration:none;color:var(--muted);font-size:.9rem;margin-left:20px}.nav a:hover{color:var(--gold)}
+.hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:55px 0 85px;position:relative}
+.kicker{color:var(--cyan);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700}.hero h1{font-size:clamp(3rem,7vw,6.4rem);line-height:.98;margin:18px 0;color:var(--white);letter-spacing:-.055em}.hero h1 span{color:var(--gold)}.hero p{max-width:610px;color:var(--muted);font-size:1.08rem}.pill{display:inline-block;border:1px solid #34516c;border-radius:30px;padding:8px 14px;margin:7px 6px 0 0;color:#dce8f2;font-size:.82rem}
+.cta{display:inline-block;margin-top:25px;padding:13px 22px;background:var(--gold);color:#101c2a;text-decoration:none;border-radius:4px;font-weight:800;letter-spacing:.04em;transition:.25s}.cta:hover{transform:translateY(-4px);box-shadow:0 12px 30px #e8b95b33}
+.sky{height:420px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:360px;height:360px;border:1px solid #35516b;border-radius:50%;animation:spin 28s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #42617b;border-radius:50%;inset:28px}.orbit:after{inset:70px}.planet{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--gold);top:34px;left:64px;box-shadow:0 0 20px var(--gold)}
+.plane{font-size:clamp(7rem,16vw,12rem);filter:drop-shadow(0 12px 24px #0008);transform:rotate(-12deg);animation:float 4s ease-in-out infinite;z-index:2}.flightpath{position:absolute;width:92%;height:70%;border:2px dashed #73d6e566;border-color:#73d6e566 transparent transparent transparent;border-radius:50%;transform:rotate(-25deg)}
+.rocket{position:absolute;right:4%;bottom:4%;font-size:3.5rem;transform:rotate(35deg);animation:launch 6s ease-in-out infinite}
+.star{position:absolute;color:var(--gold);animation:twinkle 2s infinite alternate}.s1{top:10%;left:12%}.s2{top:25%;right:8%;animation-delay:.8s}.s3{bottom:17%;left:10%;animation-delay:1.2s}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-16px) rotate(-8deg)}}@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}@keyframes launch{0%,65%{transform:translate(0,0) rotate(35deg);opacity:.85}85%{transform:translate(-65px,-75px) rotate(35deg);opacity:0}100%{transform:translate(0,0) rotate(35deg);opacity:0}}
+section{padding:76px 0}.section-tag{color:var(--gold);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.section-title{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:10px 0 28px}.lead{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,var(--panel),#0b1b2d);border:1px solid #29445e;border-radius:14px;padding:24px;transition:.25s;position:relative;overflow:hidden}.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 40px #0003}.card .ico{font-size:1.8rem}.card h3{margin:12px 0 8px}.card p,.card li{color:var(--muted);font-size:.94rem}.card ul{padding-left:19px}.wide{grid-column:span 2}.highlight{color:var(--gold)}.timeline{position:relative;margin-top:32px}.timeline:before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),var(--cyan))}.step{position:relative;padding:0 0 28px 55px}.step:before{content:"";position:absolute;left:7px;top:7px;width:18px;height:18px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px #e8b95b22}.step h3{margin:0 0 5px}.step p{margin:0;color:var(--muted)}
+.skill{margin:15px 0}.skill-head{display:flex;justify-content:space-between;color:#dce8f2;font-size:.92rem}.bar{height:7px;background:#263f57;border-radius:10px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--cyan),var(--gold));border-radius:10px}
+.quote{font-size:clamp(1.4rem,3vw,2.3rem);line-height:1.35;color:var(--white);border-left:3px solid var(--gold);padding:8px 0 8px 25px;margin:25px 0}.footer{padding:35px 0;border-top:1px solid #29445e;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer strong{color:var(--gold)}
+.badge{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-size:.83rem}.badge:before{content:"";width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:35px;min-height:auto}.sky{height:330px;grid-row:1}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.nav{align-items:flex-start}.nav div:last-child{display:none}.orbit{width:280px;height:280px}.rocket{right:8%;bottom:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">AD / AVIATION PORTFOLIO</div>
+  <div><a href="#vision">VISION</a><a href="#pathway">PATHWAY</a><a href="#skills">SKILLS</a><a href="#plan">ROADMAP</a></div>
+</header>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="kicker">Career aspiration · Commercial aviation</div>
+    <h1>Aditya<br><span>Dagar.</span></h1>
+    <p>From Aerospace Engineering to the flight deck — building a disciplined pathway toward becoming a commercial pilot and, ultimately, an Emirates Captain.</p>
+    <div><span class="pill">B.Tech · Aerospace Engineering</span><span class="pill">Lovely Professional University</span><span class="pill">Roll No. RM1P2642B41</span></div>
+    <a class="cta" href="#vision">EXPLORE MY FLIGHT PATH ↗</a>
+  </div>
+  <div class="sky" aria-label="Decorative aviation illustration">
+    <div class="orbit"><i class="planet"></i></div><div class="flightpath"></div>
+    <div class="plane">✈</div><div class="rocket">🚀</div>
+    <span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span>
+  </div>
+</section>
+<section id="vision" style="background:linear-gradient(180deg,#0b1d30,#071525)">
+ <div class="wrap">
+  <div class="section-tag">01 / The destination</div><h2 class="section-title">A clear vision. A safety-first mindset.</h2>
+  <p class="lead">My goal is to become a skilled, safety-focused commercial pilot and, after building the required experience, to become a Captain with Emirates. I am currently studying Aerospace Engineering at LPU and want to connect my understanding of aircraft and flight with professional pilot training.</p>
+  <div class="grid" style="margin-top:30px">
+   <article class="card"><div class="ico">🎓</div><h3>Build the foundation</h3><p>Complete the B.Tech while developing technical, communication and problem-solving skills.</p></article>
+   <article class="card"><div class="ico">🛫</div><h3>Earn the qualification</h3><p>Meet DGCA requirements, then complete professional pilot training and licensing.</p></article>
+   <article class="card"><div class="ico">🌍</div><h3>Reach the flight deck</h3><p>Build professional airline experience, meet Emirates requirements and apply when eligible.</p></article>
+  </div>
+ </div>
+</section>
+<section class="wrap">
+ <div class="section-tag">02 / Dream company</div><h2 class="section-title">Why Emirates?</h2>
+ <div class="grid">
+  <article class="card"><div class="ico">🌐</div><h3>Global operations</h3><p>An international network based in Dubai and a diverse global aviation environment.</p></article>
+  <article class="card"><div class="ico">✈️</div><h3>Wide-body fleet</h3><p>Major long-haul aircraft types include the Airbus A380 and Boeing 777.</p></article>
+  <article class="card"><div class="ico">🛡️</div><h3>Professional culture</h3><p>A strong focus on training, standard operating procedures, teamwork and consistent safety practices.</p></article>
+ </div>
+ <p class="lead" style="margin-top:25px">My long-term target is Captain based in Dubai. I understand that I must first serve as a First Officer, gain extensive experience and qualify for command. Emirates Captain recruitment is not normally an entry-level route.</p>
+</section>
+<section id="pathway" style="background:#0b1d30">
+ <div class="wrap">
+  <div class="section-tag">03 / The route to the cockpit</div><h2 class="section-title">The realistic pathway</h2>
+  <div class="timeline">
+   <div class="step"><h3>01 · Complete B.Tech</h3><p>Finish Aerospace Engineering and build a strong academic and technical foundation.</p></div>
+   <div class="step"><h3>02 · Confirm eligibility</h3><p>Check DGCA educational, age, medical and licensing requirements for pilot training.</p></div>
+   <div class="step"><h3>03 · CPL training</h3><p>Complete ground examinations and flight training through an appropriately approved training organisation.</p></div>
+   <div class="step"><h3>04 · First airline role</h3><p>Gain employment and build professional multi-crew airline experience and flight hours.</p></div>
+   <div class="step"><h3>05 · Meet Emirates criteria</h3><p>Meet current Captain requirements for total time, aircraft category/type, recency, ATPL and medical.</p></div>
+   <div class="step"><h3>06 · Apply and assess</h3><p>Apply through Emirates Group Careers and complete its selection, simulator and medical assessments.</p></div>
+  </div>
+ </div>
+</section>
+<section id="skills" class="wrap">
+ <div class="section-tag">04 / Personal development</div><h2 class="section-title">Skills I am committed to developing</h2>
+ <div class="grid">
+  <article class="card wide">
+   <div class="skill"><div class="skill-head"><b>Aerospace fundamentals</b><span>Aerodynamics · propulsion · structures</span></div><div class="bar"><i style="--w:88%"></i></div></div>
+   <div class="skill"><div class="skill-head"><b>Flight-related knowledge</b><span>Weather · navigation · aircraft systems</span></div><div class="bar"><i style="--w:82%"></i></div></div>
+   <div class="skill"><div class="skill-head"><b>Communication</b><span>English · listening · clear reporting</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+   <div class="skill"><div class="skill-head"><b>Decision-making</b><span>Situational awareness · judgement</span></div><div class="bar"><i style="--w:84%"></i></div></div>
+   <p><small>Illustrative focus areas, not measured proficiency scores.</small></p>
+  </article>
+  <article class="card"><div class="ico">🤝</div><h3>Teamwork</h3><p>Collaboration, leadership, crew resource management and respect for procedures.</p><div class="ico" style="margin-top:24px">⏱️</div><h3>Discipline</h3><p>Preparation, consistency, time management, fitness and lifelong learning.</p></article>
+ </div>
+</section>
+<section style="background:#0b1d30">
+ <div class="wrap">
+  <div class="section-tag">05 / Experience & exposure</div><h2 class="section-title">Learning beyond the classroom</h2>
+  <p class="lead">Internships will strengthen my engineering profile and aviation understanding; they do not replace flight training or licence requirements.</p>
+  <div class="grid" style="margin-top:25px">
+   <article class="card"><div class="ico">🧩</div><h3>Years 1–2</h3><p>Join aerospace clubs and technical events; strengthen CAD, programming and basic simulation skills; explore aviation safety and human factors.</p></article>
+   <article class="card"><div class="ico">🔬</div><h3>Years 2–3</h3><p>Seek internships in aerodynamics, propulsion, avionics, aircraft design, flight simulation or airline engineering support.</p></article>
+   <article class="card"><div class="ico">📐</div><h3>Years 3–4</h3><p>Complete an aviation-related project, build a technical portfolio and seek appropriate industry exposure.</p></article>
+  </div>
+  <p class="lead" style="margin-top:25px"><b class="highlight">Project ideas:</b> aircraft performance analysis · flight-dynamics simulation · UAV stability study · cockpit human-factors research · aviation safety case study.</p>
+ </div>
+</section>
+<section id="plan" class="wrap">
+ <div class="section-tag">06 / Execution plan</div><h2 class="section-title">From today to the Emirates flight deck</h2>
+ <div class="grid">
+  <article class="card"><h3>Now to Year 1</h3><p>Focus on B.Tech fundamentals, communication and learning about aviation regulations.</p></article>
+  <article class="card"><h3>Years 2–3</h3><p>Build projects and internship experience; research training pathways, eligibility, costs and medical requirements.</p></article>
+  <article class="card"><h3>Year 4</h3><p>Complete the B.Tech; confirm licensing eligibility and plan the CPL training route.</p></article>
+  <article class="card"><h3>After graduation</h3><p>Complete pilot training, examinations, medicals and licensing; apply for suitable entry-level airline opportunities.</p></article>
+  <article class="card"><h3>Experience phase</h3><p>Build the required professional flight hours, aircraft experience and qualifications for Emirates.</p></article>
+  <article class="card"><h3>Emirates application</h3><p>Apply for Captain vacancies when every published requirement is met.</p></article>
+ </div>
+</section>
+<section style="background:linear-gradient(135deg,#122b43,#071525)">
+ <div class="wrap">
+  <div class="section-tag">07 / Planning responsibly</div><h2 class="section-title">Financial & qualification readiness</h2>
+  <div class="grid">
+   <article class="card"><h3>Licensing goals</h3><p>Work toward applicable 10+2 Physics and Mathematics eligibility, minimum age and DGCA medical standards, theoretical examinations, approved flight training, CPL, ratings and later ATPL requirements.</p></article>
+   <article class="card"><h3>Core study areas</h3><p>Air Regulations · Air Navigation · Aviation Meteorology · Aircraft and Engines · Radio Telephony.</p></article>
+   <article class="card"><h3>Financial approach</h3><p>Budget for ground school, flight hours, examinations, medicals, travel, accommodation and ratings. Compare verified providers, funding options and written terms.</p></article>
+  </div>
+  <p class="lead" style="margin-top:24px">Captain criteria, licence rules, salaries and training requirements can change. I will verify official DGCA information and the live Emirates vacancy before making commitments or applying.</p>
+ </div>
+</section>
+<section class="wrap">
+ <div class="section-tag">08 / My commitment</div><h2 class="section-title">The journey is built one milestone at a time.</h2>
+ <div class="quote">“A clear goal, consistent preparation and a safety-first mindset will guide my journey.”</div>
+ <div class="grid">
+  <article class="card"><h3><span class="highlight">01</span> · Study</h3><p>Build strong knowledge and complete my B.Tech at LPU.</p></article>
+  <article class="card"><h3><span class="highlight">02</span> · Qualify</h3><p>Meet all applicable medical, examination, training and licensing standards.</p></article>
+  <article class="card"><h3><span class="highlight">03</span> · Gain experience</h3><p>Build professional flying experience and meet Emirates' current Captain criteria.</p></article>
+ </div>
+</section>
+</main>
+<footer class="wrap footer">
+ <div><strong>ADITYA DAGAR</strong><br>B.Tech Aerospace Engineering · Lovely Professional University</div>
+ <div>Roll No. RM1P2642B41<br>Career Aspiration Portfolio · November 2026</div>
+ <div>Reference: <a href="https://www.emiratesgroupcareers.com/pilots/" target="_blank" rel="noopener">Emirates Careers</a> · <a href="https://www.dgca.gov.in/" target="_blank" rel="noopener">DGCA</a></div>
+</footer>
+</body>
+</html>
